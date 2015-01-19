@@ -1,7 +1,29 @@
 # About
 - GDB の Tips をまとめます
 
+# Command Line Options
+````
+-q : 出力を抑制する
+-batch : バッチモードで実行する。-ex と組み合わせて使用。
+-ex "command" : command を実行する
+-p <PID> : プロセス ID が <PID> のプロセスにアタッチする
+````
+
 # Tips
+
+## 自動化
+
+### 
+- -p <PID> でプロセスにアタッチ
+- batch -ex <command> でコマンドをバッチモードで実行
+````
+# gdb -q -p <PID> -batch -ex <command>
+````
+
+- ex.
+````
+# gdb -q python -p $(pgrep test01.py) -batch -ex "info functions"
+````
 
 ## Python のスクリプトで操作する
 
