@@ -25,6 +25,13 @@
 # gdb -q python -p $(pgrep test01.py) -batch -ex "info functions"
 ````
 
+## コマンド
+
+### 文字列を出力する
+````
+printf "%s\n", <String Address>
+````
+
 ## Python のスクリプトで操作する
 
 ### Python の起動
