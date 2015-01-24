@@ -1,6 +1,9 @@
 # About
 - GDB の Tips をまとめます
 
+# Manual
+- https://sourceware.org/gdb/onlinedocs/gdb/
+
 # Command Line Options
 ````
 -q : 出力を抑制する
@@ -13,7 +16,7 @@
 
 ## 自動化
 
-### 
+### ファイルにまとめたコマンドを実行する
 - -p <PID> でプロセスにアタッチ
 - batch -ex <command> でコマンドをバッチモードで実行
 ````
