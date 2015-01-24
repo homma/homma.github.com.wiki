@@ -28,6 +28,11 @@
 # gdb -q python -p $(pgrep test01.py) -batch -ex "info functions"
 ````
 
+## 変数
+- https://sourceware.org/gdb/onlinedocs/gdb/Convenience-Vars.html
+
+- $ で始まる変数名は自由に使って良い
+
 ## コマンド
 
 ### 文字列を出力する
