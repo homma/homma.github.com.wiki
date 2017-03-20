@@ -1,0 +1,91 @@
+# curl で Gist を操作する
+
+## Anonymous ユーザとして Gist に投稿する
+
+### Gist に投稿する
+- 認証なしで Gist にデータを投稿すると Anonymous ユーザでの投稿になります
+- 自分のアカウントと全く関係なくデータを投稿できます
+
+- Gist への投稿は HTTP の POST メソッドを使用します
+- curl の -d オプションでデータを指定すると自動的に POST メソッドが使用されます
+
+- 指定するデータは、JSON 形式で、{"description":..., "public": true or false, "files": {"file name": {"content": "text data"}}} のようになります
+- description には説明を記述します
+- public には公開 Gist にするか、秘密 Gist にするかを指定します
+- 秘密 Gist にしても閲覧制限が発生するわけではなく、URL を知っている人は誰でもアクセス可能です
+- "file name" の箇所には、ファイル名を記述します
+- 一つの Gist に複数のファイルを格納することが可能です
+- content に Gist に投稿するデータを記述します
+
+- データの投稿先は https://api.github.com/gists です
+
+- Gist への投稿
+````
+$ curl -L -d '{"description":"test","public":false,"files":{"data":{"content":"my gist entry!"}}}' https://api.github.com/gists
+````
+
+### 投稿した Gist の URL を調べる
+- Gist に投稿すると、処理結果が返されます
+- 処理結果の中の、files.data.raw_url に Gist の生データの場所が含まれています
+
+- Gist に投稿し、データの場所を取得する
+````
+$ curl -s -L --data '{"description":"test","public":false,"files":{"data":{"content":"my gist entry!"}}}' https://api.github.com/gists | ruby -r JSON -e 'data = JSON.parse(STDIN.read()); puts data["files"]["data"]["raw_url"]'
+````
+
+### Gist に投稿するデータを変数で定義する
+
+- 変数化して操作しやすくします
+````
+$ DESCRIPTION="test"
+$ FILENAME="data"
+$ CONTENTS="$(date +%Y-%m-%dT%H:%M:%S): foo-bar-baz-quux"
+$ curl -s -L --data '{"description":"'${DESCRIPTION}'","public":false,"files":{"'${FILENAME}'":{"content":"'"${CONTENTS}"'"}}}' https://api.github.com/gists | ruby -r JSON -e 'data = JSON.parse(STDIN.read()); puts data["files"]["'${FILENAME}'"]["raw_url"]'
+````
+
+### Anonymous Gist の注意点
+- 一度投稿した Gist のデータは編集や削除ができません
+
+## 自分のアカウント内の Gist を操作する
+
+### personal access token の作成
+- curl を使用するか https://github.com/settings/tokens で生成します
+````
+$ curl -u <ユーザ名> -X POST -d '{"scopes":["gist"], "note":"gist updates"}' https://api.github.com/authorizations
+````
+
+- Basic 認証を使ってトークンを作成するので、ユーザ名とパスワードを指定する必要があります
+
+### トークンを使用して Gist にアクセスする
+- Gist に投稿する
+````
+$ OAUTH_TOKEN=<OAUTH_TOKEN>
+$ curl -H "Authorization: token ${OAUTH_TOKEN}" -d '{"description":"test","public":true,"files":{"data":{"content":"my gist post"}}}' https://api.github.com/gists
+````
+
+### トークンの一覧を確認する
+````
+$ curl -u <ユーザ名> https://api.github.com/authorizations
+````
+
+### トークンを削除する
+- https://github.com/settings/tokens で削除できます
+
+## 未整理事項
+
+### アップロードしたデータの編集
+````
+$ ID=<アップロードしたデータの ID>
+$ curl -s -L -X PATCH -d '{"description":"test","files":{"myfile.txt":{"content":"this is test."}}}' https://api.github.com/gists/${ID}
+````
+
+## 参考情報
+
+### Gist API
+- [API](https://developer.github.com/v3/gists/)
+- [About gists](https://help.github.com/articles/about-gists/)
+
+### 認証
+- https://developer.github.com/v3/oauth/
+- https://developer.github.com/v3/oauth_authorizations/#create-a-new-authorization
+- https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/
