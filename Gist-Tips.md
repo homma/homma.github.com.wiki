@@ -53,7 +53,8 @@ $ curl -s -L --data '{"description":"'${DESCRIPTION}'","public":false,"files":{"
 ## 自分のアカウント内の Gist を操作する（トークンを使用したアクセス）
 - OAuth 認証を使用したアクセス方法
 
-### personal access token の作成
+### トークンの作成
+- personal access token を作成します
 - curl を使用するか https://github.com/settings/tokens で生成します
 ````
 $ curl -u <ユーザ名> -X POST -d '{"scopes":["gist"], "note":"gist updates"}' https://api.github.com/authorizations
