@@ -46,7 +46,12 @@ $ curl -s -L --data '{"description":"'${DESCRIPTION}'","public":false,"files":{"
 ### Anonymous Gist の注意点
 - 一度投稿した Gist のデータは編集や削除ができません
 
-## 自分のアカウント内の Gist を操作する
+## 自分のアカウント内の Gist を操作する（パスワードを使用したアクセス）
+- Basic 認証を使用したアクセス方法
+- TBD
+
+## 自分のアカウント内の Gist を操作する（トークンを使用したアクセス）
+- OAuth 認証を使用したアクセス方法
 
 ### personal access token の作成
 - curl を使用するか https://github.com/settings/tokens で生成します
