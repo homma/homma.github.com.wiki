@@ -38,6 +38,9 @@
 ## Go
 - [GopherJS](https://github.com/gopherjs/gopherjs)
 
+## Scripting
+- [Lua](https://github.com/lua/lua)
+
 ## HyperTalk Likes
 - [LiveCodeScript](https://github.com/livecode/livecode)
 
