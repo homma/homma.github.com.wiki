@@ -8,6 +8,7 @@
 ## ML
 - [OCaml](https://github.com/ocaml)
 - [MLton](https://github.com/MLton/mlton)
+- [Poly/ML](https://github.com/polyml/polyml)
 - [Moscow ML](https://github.com/kfl/mosml)
 - [MLKit](https://github.com/melsman/mlkit)
 
