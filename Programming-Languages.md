@@ -1,6 +1,6 @@
 # Github 上のプログラミング言語
 
-## WebAssembly
+## Compiles to WebAssembly
 - [AssemblyScript](https://github.com/AssemblyScript/assemblyscript)
 
 ## Functional Programming Languages
