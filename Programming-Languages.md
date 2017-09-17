@@ -5,8 +5,12 @@
 ## Haskell
 - [GHC](https://github.com/ghc/ghc)
 
-## ML
+## OCaml
 - [OCaml](https://github.com/ocaml)
+- [BuckleScript](https://github.com/BuckleScript/bucklescript)
+- [js_of_ocaml](https://github.com/ocsigen/js_of_ocaml)
+
+## Standard ML
 - [MLton](https://github.com/MLton/mlton)
 - [Poly/ML](https://github.com/polyml/polyml)
 - [Moscow ML](https://github.com/kfl/mosml)
