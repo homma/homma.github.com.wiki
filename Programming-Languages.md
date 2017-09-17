@@ -5,6 +5,7 @@
 - [AssemblyScript](https://github.com/AssemblyScript/assemblyscript)
 - [TurboScript](https://github.com/01alchemist/TurboScript)
 - [Speedy.js](https://github.com/MichaReiser/speedy.js)
+- [ThinScript](https://github.com/evanw/thinscript)
 
 ## JavaScript Transpiler
 - [CoffeeScript](https://github.com/jashkenas/coffeescript/)
