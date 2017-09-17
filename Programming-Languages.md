@@ -3,6 +3,8 @@
 ## Compiles to WebAssembly
 - [Binaryen](https://github.com/WebAssembly/binaryen)
 - [AssemblyScript](https://github.com/AssemblyScript/assemblyscript)
+- [TurboScript](https://github.com/01alchemist/TurboScript)
+- [Speedy.js](https://github.com/MichaReiser/speedy.js)
 
 ## JavaScript Transpiler
 - [CoffeeScript](https://github.com/jashkenas/coffeescript/)
