@@ -39,7 +39,7 @@
 - [GopherJS](https://github.com/gopherjs/gopherjs)
 
 ## HyperTalk Likes
-- [LiveCode](https://github.com/livecode/livecode)
+- [LiveCodeScript](https://github.com/livecode/livecode)
 
 ## Other
 - [Haskell](https://github.com/haskell)
