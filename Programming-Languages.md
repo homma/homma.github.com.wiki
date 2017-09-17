@@ -1,6 +1,7 @@
 # Github 上のプログラミング言語
 
 ## Compiles to WebAssembly
+- [Binaryen](https://github.com/WebAssembly/binaryen)
 - [AssemblyScript](https://github.com/AssemblyScript/assemblyscript)
 
 ## JavaScript Transpiler
