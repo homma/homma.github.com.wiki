@@ -38,7 +38,7 @@
 ## Go
 - [GopherJS](https://github.com/gopherjs/gopherjs)
 
-## HyperTalk Like
+## HyperTalk Likes
 - [LiveCode](https://github.com/livecode/livecode)
 
 ## Other
