@@ -18,6 +18,7 @@
 - [MLKit](https://github.com/melsman/mlkit)
 
 ## Scheme
+- [Gauche](https://github.com/shirok/Gauche)
 - [BiwaScheme](https://github.com/biwascheme/biwascheme)
 - [Scsh](https://github.com/scheme/scsh)
 
