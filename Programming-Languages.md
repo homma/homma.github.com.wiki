@@ -1,6 +1,4 @@
 # Github 上のプログラミング言語
-- Haskell : https://github.com/haskell
-- Standard ML : https://github.com/standardml
 
 ## Functional Programming Languages
 - [PureScript](https://github.com/purescript/purescript)
@@ -25,3 +23,7 @@
 
 ## Smalltak
 - [Gnu Smalltalk](https://github.com/gnu-smalltalk)
+
+## Other
+- Haskell : https://github.com/haskell
+- Standard ML : https://github.com/standardml
