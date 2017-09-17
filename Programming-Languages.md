@@ -38,6 +38,9 @@
 ## Go
 - [GopherJS](https://github.com/gopherjs/gopherjs)
 
+## HyperTalk Like
+- [LiveCode](https://github.com/livecode/livecode)
+
 ## Other
 - [Haskell](https://github.com/haskell)
 - [Standard ML](https://github.com/standardml)
