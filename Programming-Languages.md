@@ -51,6 +51,9 @@
 ## Scripting
 - [Lua](https://github.com/lua/lua)
 
+## Dylan
+- [OpenDylan](https://github.com/dylan-lang/opendylan)
+
 ## HyperTalk Likes
 - [LiveCodeScript](https://github.com/livecode/livecode)
 
