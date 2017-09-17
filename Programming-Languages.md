@@ -29,6 +29,12 @@
 ## Smalltak
 - [Gnu Smalltalk](https://github.com/gnu-smalltalk)
 
+## Swift
+- [ShiftJS](https://github.com/shift-js/shift-js)
+
+## Go
+- [GopherJS](https://github.com/gopherjs/gopherjs)
+
 ## Other
 - [Haskell](https://github.com/haskell)
 - [Standard ML](https://github.com/standardml)
