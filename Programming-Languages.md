@@ -41,3 +41,9 @@
 ## Other
 - [Haskell](https://github.com/haskell)
 - [Standard ML](https://github.com/standardml)
+
+# Github 上のライブラリ
+
+## JavaScript DOM Related
+- [mithril.js](https://github.com/MithrilJS/mithril.js)
+- [HyperScript](https://github.com/hyperhype/hyperscript)
