@@ -40,7 +40,9 @@
 - [Scsh](https://github.com/scheme/scsh)
 
 ## Smalltak
+- [SqueakJS](https://github.com/bertfreudenberg/SqueakJS)
 - [Gnu Smalltalk](https://github.com/gnu-smalltalk)
+- [Strongtalk](https://github.com/talksmall/Strongtalk)
 
 ## Swift
 - [ShiftJS](https://github.com/shift-js/shift-js)
