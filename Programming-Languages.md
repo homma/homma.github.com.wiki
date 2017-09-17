@@ -1,5 +1,8 @@
 # Github 上のプログラミング言語
 
+## WebAssembly
+- [AssemblyScript](https://github.com/AssemblyScript/assemblyscript)
+
 ## Functional Programming Languages
 - [PureScript](https://github.com/purescript/purescript)
 
