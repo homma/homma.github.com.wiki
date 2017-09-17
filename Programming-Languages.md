@@ -26,6 +26,7 @@
 
 ## Scheme
 - [Gauche](https://github.com/shirok/Gauche)
+- [ChezScheme](https://github.com/cisco/ChezScheme)
 - [BiwaScheme](https://github.com/biwascheme/biwascheme)
 - [Scsh](https://github.com/scheme/scsh)
 
