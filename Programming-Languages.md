@@ -2,6 +2,9 @@
 - Haskell : https://github.com/haskell
 - Standard ML : https://github.com/standardml
 
+## Functional Programming Languages
+- [PureScript](https://github.com/purescript/purescript)
+
 ## Haskell
 - [GHC](https://github.com/ghc/ghc)
 
