@@ -26,5 +26,5 @@
 - [Gnu Smalltalk](https://github.com/gnu-smalltalk)
 
 ## Other
-- Haskell : https://github.com/haskell
-- Standard ML : https://github.com/standardml
+- [Haskell](https://github.com/haskell)
+- [Standard ML](https://github.com/standardml)
