@@ -5,6 +5,7 @@
 
 ## Haskell
 - [GHC](https://github.com/ghc/ghc)
+- [GHCJS](https://github.com/ghcjs/ghcjs)
 
 ## OCaml
 - [OCaml](https://github.com/ocaml)
