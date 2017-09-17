@@ -3,6 +3,9 @@
 ## Compiles to WebAssembly
 - [AssemblyScript](https://github.com/AssemblyScript/assemblyscript)
 
+## JavaScript Transpiler
+- [CoffeeScript](https://github.com/jashkenas/coffeescript/)
+
 ## Functional Programming Languages
 - [PureScript](https://github.com/purescript/purescript)
 
