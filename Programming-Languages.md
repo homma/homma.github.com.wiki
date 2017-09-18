@@ -75,6 +75,7 @@
 # Github 外の言語
 
 ## Scheme
+- [TinyScheme](http://tinyscheme.sourceforge.net/home.html)
 - [SECDR-Scheme](http://www.maroon.dti.ne.jp/nagar17/mulasame/)
 
 ## Assembler
