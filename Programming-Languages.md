@@ -70,6 +70,8 @@
 - [Haskell](https://github.com/haskell)
 - [Standard ML](https://github.com/standardml)
 
+- [OCaml Trend](https://github.com/trending/ocaml)
+
 # Github 外の言語
 
 ## Scheme
