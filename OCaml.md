@@ -63,8 +63,9 @@ print_int
 
 print_newline
 ````ocaml
-# print_newline;;
-- : unit -> unit = <fun>
+# print_string "1: ";print_newline ();print_string "2: ";;
+1: 
+2: - : unit = ()
 ````
 
 Printf.printf
