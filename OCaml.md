@@ -209,6 +209,14 @@ val ln : string = "hello"
 - : int * nativeint * int32 * int64 = (0, 0n, 0l, 0L)
 ````
 
+演算
+````ocaml
+# Int32.add 1l 2l;;
+- : int32 = 3l
+# Int32.mul 3l 4l;;
+- : int32 = 12l
+````
+
 ## 2.0 は 2. と書ける
 ````ocaml
 # 2. ** 8.
