@@ -11,6 +11,8 @@
 
 - [Input / Output](http://www2.lib.uchicago.edu/keith/ocaml-class/io.html)
 
+まずは print_string と read_line から。
+
 stdin, stdout, stderr を使用可能。
 ````ocaml
 # stdin, stdout, stderr;;
