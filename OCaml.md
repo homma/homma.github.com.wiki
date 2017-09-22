@@ -112,6 +112,27 @@ val ln : string = "hello"
 - [Built-In Data Types](http://www2.lib.uchicago.edu/keith/ocaml-class/data.html)
   - 配列は使わないのかな（書きづらそうな記法が割り当てられている）
 
+## 複数行文字列
+何も考えなくとも、複数行文字列を作成できる。  
+一行にまとめる時は \n でつなぐ。
+
+````ocaml
+# {|
+  foo
+  bar
+  baz
+  |}
+  ;;
+- : string = "\nfoo\nbar\nbaz\n"
+# "
+  foo
+  bar
+  baz
+  " 
+  ;;
+- : string = "\nfoo\nbar\nbaz\n"
+````
+
 ## Quoted String
 [Quoted String](http://caml.inria.fr/distrib/ocaml-4.04/ocaml-4.04-refman.html#sec250) は、ヒアドキュメント的な機能のようです
 
