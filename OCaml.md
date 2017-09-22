@@ -11,7 +11,7 @@
 
 参考 : [Input / Output](http://www2.lib.uchicago.edu/keith/ocaml-class/io.html)
 
-まずは print_string と read_line から。
+まずは print_endline と read_line から。
 
 入出力チャネルは stdin, stdout, stderr を使用可能。
 ````ocaml
