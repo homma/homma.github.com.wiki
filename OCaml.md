@@ -7,6 +7,15 @@
 - [User's Manual](https://caml.inria.fr/pub/docs/manual-ocaml/)
 - [Developing application with Objective Caml](https://caml.inria.fr/pub/docs/oreilly-book/html/index.html)
 
+## コンパイル情報
+S 式的なものが出力される
+````sh
+$ ocaml -dlambda
+# let foo = "foo";;
+(let (foo/1360 = "foo") (apply (field 1 (global Toploop!)) "foo" foo/1360))
+val foo : string = "foo"
+````
+
 ## ターミナル出力
 
 参考 : [Input / Output](http://www2.lib.uchicago.edu/keith/ocaml-class/io.html)
