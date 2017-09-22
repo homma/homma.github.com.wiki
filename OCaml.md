@@ -210,6 +210,15 @@ $ echo 'eval `opam config env`' >> ~/.profile
 $ . ~/.profile
 ````
 
+### 日本語出力
+参考 : [OCaml プログラムで欧文以外の文字を使う方法](https://github.com/camlspotter/ocaml-zippy-tutorial-in-japanese/blob/master/ocaml_i18n.md)
+
+````sh
+$ vi ~/.ocamlinit
+let printer ppf = Format.fprintf ppf "\"%s\"";;
+#install_printer printer
+````
+
 ### utop
 - https://github.com/realworldocaml/book/wiki/Installation-Instructions
 - rlwrap よりも utop を使用することが推奨されているみたい
@@ -230,7 +239,7 @@ $ echo 'alias ocaml="rlwrap ocaml"' >> ~/.profile
 ````
 
 アンインストール
-````
+````sh
 $ brew uninstall rlwrap readline
 $ vi ~/.profile
 # alias を消す
