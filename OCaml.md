@@ -13,7 +13,7 @@
 
 まずは print_string と read_line から。
 
-stdin, stdout, stderr を使用可能。
+入出力チャネルは stdin, stdout, stderr を使用可能。
 ````ocaml
 # stdin, stdout, stderr;;
 - : in_channel * out_channel * out_channel = (<abstr>, <abstr>, <abstr>)
