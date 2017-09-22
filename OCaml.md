@@ -1,6 +1,10 @@
 # Study
 
-
+## 学習リソース
+- [OCaml チュートリアル](https://ocaml.org/learn/tutorials/index.ja.html)
+- [お気楽 OCaml プログラミング入門](http://www.geocities.jp/m_hiroi/func/ocaml.html)
+- [Real World OCaml](https://realworldocaml.org/v1/en/html/index.html)
+- [User's Manual](https://caml.inria.fr/pub/docs/manual-ocaml/)
 
 ## OCaml: ターミナル出力
 
@@ -65,7 +69,7 @@ Printf.printf
 - : unit = ()
 ````
 
-## OCaml: ターミナル入力
+## ターミナル入力
 
 input_char
 ````ocaml
@@ -98,3 +102,89 @@ read_line
 hello
 val ln : string = "hello"
 ````
+
+## リテラル
+- [Built-In Data Types](http://www2.lib.uchicago.edu/keith/ocaml-class/data.html)
+  - 配列は使わないのかな（書きづらそうな記法が割り当てられている）
+
+## Quoted String
+[Quoted String](http://caml.inria.fr/distrib/ocaml-4.04/ocaml-4.04-refman.html#sec250) は、ヒアドキュメント的な機能のようです
+
+````ocaml
+# {|foo|};;
+- : string = "foo"
+````
+
+{tag|string|tag} とすると、マッチする tag のチェックが行われるので、以下のようなことができる。
+
+````
+# {tag|foo|};;|tag};;
+- : string = "foo|};;"
+````
+
+## 文字コード
+- OCaml をカジュアルに使いづらい原因の一つ
+  - 今の時代に、Latin-1 決め打ちの文字列は辛い
+  - 普通の言語なら、Modernization の名の下に一番最初に修正される箇所
+
+- [Fantasy World OCaml](http://web.archive.org/web/20150103062003/http://chaudhuri.info/misc/fwocaml/)
+  - UTF-8 対応は本当にその通り
+- [OCaml プログラムで欧文以外の文字を使う方法](https://github.com/camlspotter/ocaml-zippy-tutorial-in-japanese/blob/master/ocaml_i18n.md)
+  - ありがたい情報
+
+## REPL
+- ocaml コマンド : 行編集機能がない
+- utop : メタキー打ちづらい、余計な表示がある、メンテナー募集中
+- rlwrap : 個人的に readline を使いたくない（GNU が戦略に利用した経緯があるため）
+
+## utop
+- https://github.com/diml/utop
+
+- #utop_bindings;; するとキーバインドを確認できる
+  - 大体は普通の emacs 風のキーバインド
+
+### 良いところ
+- キーワードや変数を補完してくれる
+
+### ダメなところ
+- macOS だとメタキーが使えない
+  - Terminal.app の設定で「メタキーとして Option キーを使用」にチェックを入れると、Option キーがメタキーになる
+- Ctrl-P で上の行に移動できるけど、一番上の行にいる時に、一つ前のコードに移動できない
+  - Opt をメタキーにして、Opt-P を使用することは可能ですが、Opt-P は押しづらい
+- 全角文字には対応していない
+  - カーソルの位置は半角文字の文字数で決まっているみたい
+
+- 不要な情報が表示される
+  - 時刻が入っている行は不要
+
+## 数値
+````ocaml
+# 0,0n,0l,0L;;
+- : int * nativeint * int32 * int64 = (0, 0n, 0l, 0L)
+````
+
+## 2.0 は 2. と書ける
+````ocaml
+# 2. ** 8.
+  ;;
+- : float = 256.
+````
+- OCaml's exponential operator uses float for its arguments.
+
+## インストール
+- https://ocaml.org/docs/install.html#macOS
+- https://github.com/realworldocaml/book/wiki/Installation-Instructions
+- rlwrap よりも utop を使用することが推奨されているみたい
+- core もインストールが推奨されている
+
+````sh
+$ brew install ocaml
+$ brew install opam
+$ opam init
+$ echo 'eval `opam config env`' >> ~/.profile
+$ . ~/.profile
+$ opam install core utop
+$ utop
+````
+
+- utop は微妙な感じ。センス！
