@@ -279,3 +279,17 @@ $ vi ~/.profile
 
 - rlwrap は行単位での編集しかできない（;; 単位で戻れない）
 - シンボルの補完ができない
+
+## 関数合成
+- [Pervasives](https://caml.inria.fr/pub/docs/manual-ocaml/libref/Pervasives.html)
+
+- fun1 @@ fun2 @@ fun3 arg で、fun1 (fun2 (fun3 arg)) の意味
+- fun1 arg |> fun2 |> fun3 で、fun3 (fun2 (fun1 arg)) の意味
+
+````ocaml
+print_endline @@ string_of_int 0;
+string_of_int 0 |> print_endline;;
+````
+
+- @@ は ML の o や Haskell の . に相当
+- 良い感じ
