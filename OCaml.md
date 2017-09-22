@@ -9,7 +9,7 @@
 
 ## コンパイル情報
 S 式的なものが出力される
-````sh
+````ocaml
 $ ocaml -dlambda
 # let foo = "foo";;
 (let (foo/1360 = "foo") (apply (field 1 (global Toploop!)) "foo" foo/1360))
