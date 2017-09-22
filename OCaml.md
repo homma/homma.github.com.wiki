@@ -200,9 +200,6 @@ val ln : string = "hello"
 
 ## インストール
 - https://ocaml.org/docs/install.html#macOS
-- https://github.com/realworldocaml/book/wiki/Installation-Instructions
-- rlwrap よりも utop を使用することが推奨されているみたい
-- core もインストールが推奨されている
 
 ````sh
 $ brew install ocaml
@@ -210,8 +207,33 @@ $ brew install opam
 $ opam init
 $ echo 'eval `opam config env`' >> ~/.profile
 $ . ~/.profile
+````
+
+### utop
+- https://github.com/realworldocaml/book/wiki/Installation-Instructions
+- rlwrap よりも utop を使用することが推奨されているみたい
+- core もインストールが推奨されている
+
+````sh
 $ opam install core utop
 $ utop
 ````
 
 - utop は微妙な感じ。センス！
+
+### rlwrap
+インストール
+````sh
+$ brew install rlwrap
+$ echo 'alias ocaml="rlwrap ocaml"' >> ~/.profile
+````
+
+アンインストール
+````
+$ brew uninstall rlwrap readline
+$ vi ~/.profile
+# alias を消す
+````
+
+- rlwrap は行単位での編集しかできない（;; 単位で戻れない）
+- シンボルの補完ができない
