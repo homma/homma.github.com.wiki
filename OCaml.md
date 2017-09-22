@@ -77,6 +77,15 @@ print_newline
 2: - : unit = ()
 ````
 
+prerr_endline
+````ocaml
+# prerr_endline "Error: watch out!";;
+Error: watch out!
+- : unit = ()
+````
+
+prerr_char, prerr_float, prerr_int, prerr_newline, ... は省略
+
 Printf.printf
 ````ocaml
 # Printf.printf "%s\n" "こんにちは";;
