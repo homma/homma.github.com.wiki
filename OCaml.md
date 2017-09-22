@@ -56,7 +56,7 @@ print_endline
 ````
 
 print_int
-````
+````ocaml
 # print_int 0;;
 0- : unit = ()
 ````
@@ -143,7 +143,7 @@ val ln : string = "hello"
 
 {tag|string|tag} とすると、マッチする tag のチェックが行われるので、以下のようなことができる。
 
-````
+````ocaml
 # {tag|foo|};;|tag};;
 - : string = "foo|};;"
 ````
