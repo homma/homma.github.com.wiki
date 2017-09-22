@@ -84,7 +84,7 @@ Error: watch out!
 - : unit = ()
 ````
 
-prerr_char, prerr_float, prerr_int, prerr_newline, ... は省略
+prerr_bytes, prerr_char, prerr_float, prerr_int, prerr_newline, ... は省略
 
 Printf.printf
 ````ocaml
