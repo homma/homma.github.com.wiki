@@ -7,7 +7,7 @@
 - [User's Manual](https://caml.inria.fr/pub/docs/manual-ocaml/)
 - [Developing application with Objective Caml](https://caml.inria.fr/pub/docs/oreilly-book/html/index.html)
 
-## OCaml: ターミナル出力
+## ターミナル出力
 
 - [Input / Output](http://www2.lib.uchicago.edu/keith/ocaml-class/io.html)
 
