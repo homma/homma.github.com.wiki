@@ -215,6 +215,12 @@ val ln : string = "hello"
 - : int32 = 3l
 # Int32.mul 3l 4l;;
 - : int32 = 12l
+# Int32.sub 0l 10l;;
+- : int32 = -10l
+# Int32.div 0l 3l;;
+- : int32 = 0l
+# Int32.div 0l 0l;;
+Exception: Division_by_zero.
 ````
 
 ## 2.0 は 2. と書ける
