@@ -159,9 +159,10 @@ val ln : string = "hello"
   - ありがたい情報
 
 ## REPL
-- ocaml コマンド : 行編集機能がない
+- ocaml toplevel : 行編集機能がない
 - utop : メタキー打ちづらい、余計な表示がある、メンテナー募集中
-- rlwrap : 個人的に readline を使いたくない（GNU が戦略に利用した経緯があるため）
+- rlwrap : プログラム単位での履歴移動ができない、補完ができない、個人的に readline を使いたくない（GNU が戦略に利用した経緯があるため）
+- ledit : 開発終了した模様
 
 ## utop
 - https://github.com/diml/utop
