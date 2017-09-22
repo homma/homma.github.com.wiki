@@ -9,6 +9,8 @@
 
 ## OCaml: ターミナル出力
 
+- [Input / Output](http://www2.lib.uchicago.edu/keith/ocaml-class/io.html)
+
 stdin, stdout, stderr を使用可能。
 ````ocaml
 # stdin, stdout, stderr;;
