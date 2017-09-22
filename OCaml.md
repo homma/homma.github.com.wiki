@@ -9,7 +9,7 @@
 
 ## ターミナル出力
 
-- [Input / Output](http://www2.lib.uchicago.edu/keith/ocaml-class/io.html)
+参考 : [Input / Output](http://www2.lib.uchicago.edu/keith/ocaml-class/io.html)
 
 まずは print_string と read_line から。
 
