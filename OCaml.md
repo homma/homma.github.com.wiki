@@ -7,6 +7,15 @@
 - [User's Manual](https://caml.inria.fr/pub/docs/manual-ocaml/)
 - [Developing application with Objective Caml](https://caml.inria.fr/pub/docs/oreilly-book/html/index.html)
 
+## 数値表現
+2 進数、8 進数、16 進数の表記方法が用意されている
+````ocaml
+# 0b1, 0o7, 0xF;;
+- : int * int * int = (1, 7, 15)
+# 0b11 + 0o77 + 0xFF;;
+- : int = 321
+````
+
 ## コンパイル情報
 S 式的なものが出力される
 ````ocaml
