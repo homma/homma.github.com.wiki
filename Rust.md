@@ -5,7 +5,7 @@ HTML を生成することは簡単。
 
 JavaScript の置き換えとして使うには十分ではない感じ。
 
-ツールのインストール
+Emscripten のインストール
 ````sh
 $ rustup target add asmjs-unknown-emscripten
 $ mkdir -p ~/Applications/Emscripten; cd $_
@@ -29,7 +29,7 @@ $ node javascript.js
 こんにちは
 ````
 
-ツールの削除
+Emscripten の削除
 ````sh
 $ vi .profile
 # emsdk_env.sh の行を削除
