@@ -19,7 +19,7 @@ $ echo ". Applications/Emscripten/emsdk-portable/emsdk_env.sh" >> ~/.profile
 $ . ~/.profile
 ````
 
-Homebrew でインストールすると、node もインストールされてしまい、node のバイナリが複数インストールされてしまうので、手動でインストールします
+Homebrew でインストールすると、node もインストールされてしまい、node のバイナリが複数インストールされてしまうので、手動でインストールしています
 
 コンパイルと実行
 ````sh
