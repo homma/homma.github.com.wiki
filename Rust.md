@@ -19,6 +19,8 @@ $ echo ". Applications/Emscripten/emsdk-portable/emsdk_env.sh" >> ~/.profile
 $ . ~/.profile
 ````
 
+Homebrew でインストールすると、node もインストールされてしまい、node のバイナリが複数インストールされてしまうので、手動でインストールします
+
 コンパイルと実行
 ````sh
 $ vi javascript.rs 
