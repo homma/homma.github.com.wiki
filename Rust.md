@@ -54,6 +54,14 @@ $ node javascript.js
 こんにちは
 ````
 
+片付け
+````sh
+$ vi .profile
+# emsdk_env.sh の行をコメントアウト
+````
+
+Emscripten が古いバージョンの Node.js を参照するので、使用しない時はコメントアウトしておきます（関数にしても良いと思います）
+
 Emscripten の削除
 ````sh
 $ vi .profile
