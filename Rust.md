@@ -1,6 +1,26 @@
 ## 学習リソース
 * [関数型プログラマのための Rust](http://postd.cc/rust-for-functional-programmers/)
 
+## メソッドの追加
+JavaScript でよく書くこれは、
+````javascript
+function myobj() {
+  this.name = "myobj";
+}
+myobj.prototype.about = () => { console.log("This is my object.") }
+myobj.prototype.name = () => { console.log(this.name) }
+let m = new myobj();
+m.about();
+````
+
+Rust だとこうなる
+````rust
+struct MyObj {name: String}
+impl MyObj { fn about(&self) { println!("This is my object.") } }
+impl MyObj { fn name(&self) { println!("{}", self.name) } }
+fn main() { let m = MyObj {name: "myobj".to_string()}; m.about() }
+````
+
 ## JavaScript にコンパイルする
 Emscripten で Rust のコードから JavaScript を生成できます。  
 ただし、DOM をいじるのはハードルが高そう。  
