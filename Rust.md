@@ -20,13 +20,18 @@ $ . ~/.profile
 ````
 
 コンパイルと実行
-````
+````sh
 $ vi javascript.rs 
 fn main() { println!("こんにちは"); }
 
 $ rustc --target=asmjs-unknown-emscripten javascript.rs
 $ node javascript.js
 こんにちは
+````
+
+ツールの削除
+````sh
+$ vi .profile 
 ````
 
 ## インストール
@@ -45,6 +50,9 @@ $ rustc --version
 rustup の削除は rustup self uninstall
 ````sh
  $ rustup self uninstall
+# emsdk_env.sh の行を削除
+
+$ rm -rf ~/Applications/Emscripten
 ````
 
 rust 環境の更新は rust update
