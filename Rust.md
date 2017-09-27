@@ -31,7 +31,10 @@ $ node javascript.js
 
 ツールの削除
 ````sh
-$ vi .profile 
+$ vi .profile
+# emsdk_env.sh の行を削除
+
+$ rm -rf ~/Applications/Emscripten
 ````
 
 ## インストール
@@ -50,9 +53,6 @@ $ rustc --version
 rustup の削除は rustup self uninstall
 ````sh
  $ rustup self uninstall
-# emsdk_env.sh の行を削除
-
-$ rm -rf ~/Applications/Emscripten
 ````
 
 rust 環境の更新は rust update
