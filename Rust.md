@@ -30,8 +30,7 @@ JavaScript いいなと思ってしまいますが、Rust もそのうち慣れ�
 
 ## JavaScript にコンパイルする
 Emscripten で Rust のコードから JavaScript を生成できます。  
-ただし、DOM をいじるのはハードルが高そう。  
-HTML を生成することは簡単。
+ただし、DOM をいじるのはハードルが高そう。
 
 JavaScript の置き換えとして使うには十分ではない感じ。
 
