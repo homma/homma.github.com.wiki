@@ -1,3 +1,6 @@
+## 学習リソース
+* [関数型プログラマのための Rust](http://postd.cc/rust-for-functional-programmers/)
+
 ## JavaScript にコンパイルする
 Emscripten で Rust のコードから JavaScript を生成できます。  
 ただし、DOM をいじるのはハードルが高そう。  
