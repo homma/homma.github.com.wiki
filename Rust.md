@@ -1,3 +1,30 @@
+## JavaScript にコンパイルする
+Emscripten で Rust のコードから JavaScript を生成できます。  
+ただし、DOM をいじるのはハードルが高そう。  
+HTML を生成することは簡単。
+
+ツールのインストール
+````sh
+$ rustup target add asmjs-unknown-emscripten
+$ mkdir -p ~/Applications/Emscripten; cd $_
+$ curl -O -# https://s3.amazonaws.com/mozilla-games/emscripten/releases/emsdk-portable.tar.gz
+$ tar zxf emsdk-portable.tar.gz
+$ cd emsdk-portable
+$ ./emsdk update
+$ ./emsdk install latest
+$ ./emsdk activate latest
+$ echo ". Applications/Emscripten/emsdk-portable/emsdk_env.sh" >> ~/.profile
+````
+
+コンパイルと実行
+````
+$ vi javascript.rs 
+fn main() { println!("こんにちは"); }
+
+$ rustc --target=asmjs-unknown-emscripten javascript.rs
+$ node javascript.js
+こんにちは
+````
 
 ## インストール
 rustup を使用することが推奨されている  
