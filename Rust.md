@@ -17,6 +17,11 @@ rustup の削除は rustup self uninstall
  $ rustup self uninstall
 ````
 
+rust 環境の更新は rust update
+````sh
+$ rust update
+````
+
 rustup の更新は rustup self update
 ````sh
 $ rustup self update
