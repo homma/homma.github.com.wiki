@@ -14,6 +14,7 @@ $ ./emsdk update
 $ ./emsdk install latest
 $ ./emsdk activate latest
 $ echo ". Applications/Emscripten/emsdk-portable/emsdk_env.sh" >> ~/.profile
+$ . ~/.profile
 ````
 
 コンパイルと実行
