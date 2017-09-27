@@ -21,6 +21,8 @@ impl MyObj { fn name(&self) { println!("{}", self.name) } }
 fn main() { let m = MyObj {name: "myobj".to_string()}; m.about() }
 ````
 
+JavaScript いいなと思ってしまいますが、Rust もそのうち慣れるでしょう
+
 ## JavaScript にコンパイルする
 Emscripten で Rust のコードから JavaScript を生成できます。  
 ただし、DOM をいじるのはハードルが高そう。  
