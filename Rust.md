@@ -5,12 +5,13 @@
 JavaScript でよく書くこれは、
 ````javascript
 function myobj() {
-  this.name = "myobj";
+  this._name = "myobj";
 }
 myobj.prototype.about = () => { console.log("This is my object.") }
-myobj.prototype.name = () => { console.log(this.name) }
+myobj.prototype.name = function() { console.log(this._name) }
 let m = new myobj();
 m.about();
+m.name();
 ````
 
 Rust だとこうなる
@@ -18,7 +19,7 @@ Rust だとこうなる
 struct MyObj {name: String}
 impl MyObj { fn about(&self) { println!("This is my object.") } }
 impl MyObj { fn name(&self) { println!("{}", self.name) } }
-fn main() { let m = MyObj {name: "myobj".to_string()}; m.about() }
+fn main() { let m = MyObj{name: "myobj".to_string()}; m.about(); m.name(); }
 ````
 
 JavaScript いいなと思ってしまいますが、Rust もそのうち慣れるでしょう
