@@ -30,7 +30,7 @@ JavaScript いいなと思ってしまいますが、Rust もそのうち慣れ�
 
 ## ウェブブラウザで実行する
 Emscripten で Rust のコードから JavaScript のコードを生成できます。  
-Rust を JavaScript に Transpile しているのではなく、Rust のコードがそのまま JavaScript になっているわけではありません。  
+ただし、Rust のコードがそのまま JavaScript に変換されるわけではありません。  
 asm.js については詳しくないので、詳細は要確認。  
 DOM をいじるのはハードルが高そう。
 
