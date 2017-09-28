@@ -28,9 +28,11 @@ fn main() { let m = MyObj{name: "myobj".to_string()}; m.about(); m.name(); }
 
 JavaScript いいなと思ってしまいますが、Rust もそのうち慣れるでしょう
 
-## JavaScript にコンパイルする
-Emscripten で Rust のコードから JavaScript を生成できます。  
-ただし、DOM をいじるのはハードルが高そう。
+## ウェブブラウザで実行する
+Emscripten で Rust のコードから JavaScript のコードを生成できます。  
+Rust を JavaScript に Transpile しているのではなく、Rust のコードがそのまま JavaScript になっているわけではありません。  
+asm.js については詳しくないので、詳細は要確認。  
+DOM をいじるのはハードルが高そう。
 
 JavaScript の置き換えとして使うには十分ではない感じ。
 
