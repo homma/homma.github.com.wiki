@@ -1,5 +1,6 @@
 ## 学習リソース
 * [関数型プログラマのための Rust](http://postd.cc/rust-for-functional-programmers/)
+* [Rust by Example](http://rust-lang-ja.org/rust-by-example/)
 
 ## メソッドの追加
 JavaScript でよく書くこれは、
