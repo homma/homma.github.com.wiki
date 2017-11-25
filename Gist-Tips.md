@@ -55,16 +55,44 @@ ruby -r JSON -e 'data = JSON.parse(STDIN.read()); puts data["files"]["'${FILENAM
 $ AUTH=$(echo -n "user:passwd" | base64)
 $ HEADER="Authorization: Basic ${AUTH}"
 $ DATA='{"description":"test","public":true,"files":{"data":{"content":"my gist post"}}}'
-$ curl -H "${HEADER}" -d "${DATA}" https://api.github.com/gists
+$ GIST=$(curl -sH "${HEADER}" -d "${DATA}" https://api.github.com/gists)
+$ ID=$(echo ${GIST} | node -e 'process.stdin.on("data", d => console.log(JSON.parse(d).id))')
+$ echo ${ID}
 ````
-
+- ID が Gist のユニーク ID
 - メソッドは POST
 
-### 投稿済みの Gist の取得
+### 投稿済みの Gist 一覧の取得
 ````
 $ AUTH=$(echo -n "user:passwd" | base64)
 $ HEADER="Authorization: Basic ${AUTH}"
 $ curl -H "${HEADER}" https://api.github.com/gists
+````
+
+### Gist の更新（データの更新）
+````
+$ ID=<アップロードしたデータの ID>
+$ DATA='{"description":"test","files":{"data":{"content":"this is my update."}}}' 
+$ curl -H "${HEADER}" -d "${DATA}" https://api.github.com/gists/${ID}
+````
+
+- 同じ ID で POST すると上書きされる
+
+### Gist の更新（ファイルの追加）
+````
+$ ID=<アップロードしたデータの ID>
+$ DATA='{"description":"test","files":{"data2":{"content":"my file 2."}}}' 
+$ curl -H "${HEADER}" -d "${DATA}" https://api.github.com/gists/${ID}
+````
+
+- 同じ ID に対して、異なるファイル名を POST するとファイルが追加される
+
+### Gist の削除
+- 最新の Gist を削除
+````
+$ GISTS=$(curl -sH "${HEADER}" https://api.github.com/gists)
+$ ID=$(echo ${GISTS} | node -e 'process.stdin.on("data", d => {let j = JSON.parse(d); console.log(j[0].id)})')
+$ curl -X DELETE -H "${HEADER}" https://api.github.com/gists/${ID}
 ````
 
 ## 自分のアカウント内の Gist を操作する（トークンを使用したアクセス）
