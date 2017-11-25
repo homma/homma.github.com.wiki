@@ -164,13 +164,9 @@ $ curl -X DELETE -sH "${HEADER}" https://api.github.com/authorizations/${ID}
 - トークンの ID は、トークンの一覧から取得できます
 - https://github.com/settings/tokens からも削除できます
 
-## 未整理事項
-
-### アップロードしたデータの編集
-````
-$ ID=<アップロードしたデータの ID>
-$ curl -s -L -X PATCH -d '{"description":"test","files":{"myfile.txt":{"content":"this is test."}}}' https://api.github.com/gists/${ID}
-````
+## ToDo
+- JavaScript から操作する方法の確立
+  - XMLHttpRequest で OK なはず
 
 ## 参考情報
 
