@@ -69,6 +69,16 @@ $ HEADER="Authorization: Basic ${AUTH}"
 $ curl -H "${HEADER}" https://api.github.com/gists
 ````
 
+### Gist の検索
+- description で検索する
+````bash
+$ GISTS=$(curl -sH "${HEADER}" https://api.github.com/gists)
+$ DESCRIPTION="test post"
+$ ID=$(echo ${GISTS} |\
+node -e 'process.stdin.on("data", d => {let j = JSON.parse(d); console.log(j.filter(v => v.description == process.argv[1] )[0].id)})' "${DESCRIPTION}")
+$ echo ${ID}
+````
+
 ### Gist の更新（データの更新）
 ````
 $ ID=<アップロードしたデータの ID>
