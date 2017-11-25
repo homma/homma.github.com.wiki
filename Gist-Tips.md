@@ -104,7 +104,7 @@ $ curl -H "${HEADER}" -d "${DATA}" https://api.github.com/gists/${ID}
 - 同じ ID に対して、異なるファイル名を POST するとファイルが追加される
 
 ### Gist の削除
-- 最新の Gist を削除
+- 最新の Gist を削除する例
 ````
 $ GISTS=$(curl -sH "${HEADER}" https://api.github.com/gists)
 $ ID=$(echo ${GISTS} | node -e 'process.stdin.on("data", d => {let j = JSON.parse(d); console.log(j[0].id)})')
@@ -172,6 +172,7 @@ $ curl -X DELETE -sH "${HEADER}" https://api.github.com/authorizations/${ID}
 ## ToDo
 - JavaScript から操作する方法の確立
   - XMLHttpRequest で OK なはず
+  - GitHub API は CORS をサポートしている : [参考](https://developer.github.com/v3/#cross-origin-resource-sharing)
 
 ## 参考情報
 
