@@ -111,6 +111,11 @@ $ curl -H "${HEADER}" -d "${DATA}" https://api.github.com/authorizations
 
 - Basic 認証を使ってトークンを作成するので、ユーザ名とパスワードを指定する必要があります
 
+- ユーザ名とパスワードは URL に挿入することも可能
+````
+$ curl -d "${DATA}" https://user:passwd@api.github.com/authorizations
+````
+
 ### トークンを使用して Gist にアクセスする
 - Gist に投稿する
 ````bash
