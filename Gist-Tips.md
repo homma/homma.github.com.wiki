@@ -47,11 +47,22 @@ $ curl -s -L --data '{"description":"'${DESCRIPTION}'","public":false,"files":{"
 - 一度投稿した Gist のデータは編集や削除ができません
 
 ## 自分のアカウント内の Gist を操作する（パスワードを使用したアクセス）
+
+### Gist の投稿
 ````bash
 $ AUTH=$(echo -n "user:passwd" | base64)
 $ HEADER="Authorization: Basic ${AUTH}"
 $ DATA='{"description":"test","public":true,"files":{"data":{"content":"my gist post"}}}'
-$ curl -H ${HEADER} -d ${DATA} https://api.github.com/gists
+$ curl -H "${HEADER}" -d "${DATA}" https://api.github.com/gists
+````
+
+- メソッドは POST
+
+### 投稿済みの Gist の取得
+````
+$ AUTH=$(echo -n "user:passwd" | base64)
+$ HEADER="Authorization: Basic ${AUTH}"
+$ curl -H "${HEADER}" https://api.github.com/gists
 ````
 
 ## 自分のアカウント内の Gist を操作する（トークンを使用したアクセス）
@@ -61,21 +72,39 @@ $ curl -H ${HEADER} -d ${DATA} https://api.github.com/gists
 - personal access token を作成します
 - curl を使用するか https://github.com/settings/tokens で生成します
 ````
-$ curl -u <ユーザ名> -X POST -d '{"scopes":["gist"], "note":"gist updates"}' https://api.github.com/authorizations
+$ AUTH=$(echo -n "user:passwd" | base64)
+$ HEADER="Authorization: Basic ${AUTH}"
+$ DATA='{"scopes":["gist"], "note":"gist updates"}'
+$ curl -H "${HEADER}" -d "${DATA}" https://api.github.com/authorizations
 ````
 
 - Basic 認証を使ってトークンを作成するので、ユーザ名とパスワードを指定する必要があります
 
 ### トークンを使用して Gist にアクセスする
 - Gist に投稿する
-````
+````bash
 $ OAUTH_TOKEN=<OAUTH_TOKEN>
-$ curl -H "Authorization: token ${OAUTH_TOKEN}" -d '{"description":"test","public":true,"files":{"data":{"content":"my gist post"}}}' https://api.github.com/gists
+$ HEADER="Authorization: token ${OAUTH_TOKEN}"
+$ DATA='{"description":"test","public":true,"files":{"data":{"content":"my gist post"}}}'
+$ curl -H "${HEADER}" -d "${DATA}" https://api.github.com/gists
+````
+
+### 作成されたトークンを確認する
+- トークン自体は表示されません
+````
+$ AUTH=$(echo -n "user:passwd" | base64)
+$ HEADER="Authorization: Basic ${AUTH}"
+$ TOKENS=$(curl -s -H "${HEADER}" https://api.github.com/authorizations)
+$ echo ${TOKENS} | \
+node -e 'process.stdin.on("data", d => {let j = JSON.parse(d);let arr = j.filter(v => v.app.name == "gist updates"); console.log(arr[0])})'
 ````
 
 ### トークンの一覧を確認する
+- トークン自体は表示されません
 ````
-$ curl -u <ユーザ名> https://api.github.com/authorizations
+$ AUTH=$(echo -n "user:passwd" | base64)
+$ HEADER="Authorization: Basic ${AUTH}"
+$ curl -s -H "${HEADER}" https://api.github.com/authorizations
 ````
 
 ### トークンを削除する
