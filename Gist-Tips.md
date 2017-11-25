@@ -51,6 +51,8 @@ ruby -r JSON -e 'data = JSON.parse(STDIN.read()); puts data["files"]["'${FILENAM
 ## 自分のアカウント内の Gist を操作する（パスワードを使用したアクセス）
 
 ### Gist の投稿
+- curl -H <認証情報> -d <投稿するデータ> https://api.github.com/gists を実行すると Gist にデータを投稿できます
+
 ````bash
 $ AUTH=$(echo -n "user:passwd" | base64)
 $ HEADER="Authorization: Basic ${AUTH}"
@@ -63,6 +65,9 @@ $ echo ${ID}
 - メソッドは POST
 
 ### 投稿済みの Gist 一覧の取得
+- https://api.github.com/gists を GET すると Gist の一覧を取得できます
+- 認証情報をつけないで GET すると全ての Gist が対象となります
+
 ````
 $ AUTH=$(echo -n "user:passwd" | base64)
 $ HEADER="Authorization: Basic ${AUTH}"
