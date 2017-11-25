@@ -30,7 +30,8 @@ $ curl -L -d '{"description":"test","public":false,"files":{"data":{"content":"m
 
 - Gist に投稿し、データの場所を取得する
 ````
-$ curl -s -L --data '{"description":"test","public":false,"files":{"data":{"content":"my gist entry!"}}}' https://api.github.com/gists | ruby -r JSON -e 'data = JSON.parse(STDIN.read()); puts data["files"]["data"]["raw_url"]'
+$ curl -s -L --data '{"description":"test","public":false,"files":{"data":{"content":"my gist entry!"}}}' https://api.github.com/gists | \
+ruby -r JSON -e 'data = JSON.parse(STDIN.read()); puts data["files"]["data"]["raw_url"]'
 ````
 
 ### Gist に投稿するデータを変数で定義する
@@ -40,7 +41,8 @@ $ curl -s -L --data '{"description":"test","public":false,"files":{"data":{"cont
 $ DESCRIPTION="test"
 $ FILENAME="data"
 $ CONTENTS="$(date +%Y-%m-%dT%H:%M:%S): foo-bar-baz-quux"
-$ curl -s -L --data '{"description":"'${DESCRIPTION}'","public":false,"files":{"'${FILENAME}'":{"content":"'"${CONTENTS}"'"}}}' https://api.github.com/gists | ruby -r JSON -e 'data = JSON.parse(STDIN.read()); puts data["files"]["'${FILENAME}'"]["raw_url"]'
+$ curl -s -L --data '{"description":"'${DESCRIPTION}'","public":false,"files":{"'${FILENAME}'":{"content":"'"${CONTENTS}"'"}}}' https://api.github.com/gists | \
+ruby -r JSON -e 'data = JSON.parse(STDIN.read()); puts data["files"]["'${FILENAME}'"]["raw_url"]'
 ````
 
 ### Anonymous Gist の注意点
