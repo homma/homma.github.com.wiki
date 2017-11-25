@@ -150,11 +150,19 @@ node -e 'process.stdin.on("data", d => {let j = JSON.parse(d);let arr = j.filter
 ````
 $ AUTH=$(echo -n "user:passwd" | base64)
 $ HEADER="Authorization: Basic ${AUTH}"
-$ curl -s -H "${HEADER}" https://api.github.com/authorizations
+$ curl -sH "${HEADER}" https://api.github.com/authorizations
 ````
 
+- この出力からトークンの ID を取得することができます
+
 ### トークンを削除する
-- https://github.com/settings/tokens で削除できます
+````
+$ ID=<トークンの ID>
+$ curl -X DELETE -sH "${HEADER}" https://api.github.com/authorizations/${ID}
+````
+
+- トークンの ID は、トークンの一覧から取得できます
+- https://github.com/settings/tokens からも削除できます
 
 ## 未整理事項
 
