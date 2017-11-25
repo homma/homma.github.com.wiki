@@ -47,8 +47,12 @@ $ curl -s -L --data '{"description":"'${DESCRIPTION}'","public":false,"files":{"
 - 一度投稿した Gist のデータは編集や削除ができません
 
 ## 自分のアカウント内の Gist を操作する（パスワードを使用したアクセス）
-- Basic 認証を使用したアクセス方法
-- TBD
+````bash
+$ AUTH=$(echo -n "user:passwd" | base64)
+$ HEADER="Authorization: Basic ${AUTH}"
+$ DATA='{"description":"test","public":true,"files":{"data":{"content":"my gist post"}}}'
+$ curl -H ${HEADER} -d ${DATA} https://api.github.com/gists
+````
 
 ## 自分のアカウント内の Gist を操作する（トークンを使用したアクセス）
 - OAuth 認証を使用したアクセス方法
