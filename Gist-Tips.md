@@ -77,6 +77,7 @@ $ curl -H "${HEADER}" -d "${DATA}" https://api.github.com/gists/${ID}
 ````
 
 - 同じ ID で POST すると上書きされる
+- -X PATCH でも更新できる
 
 ### Gist の更新（ファイルの追加）
 ````
