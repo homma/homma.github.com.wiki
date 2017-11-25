@@ -172,7 +172,7 @@ $ curl -X DELETE -sH "${HEADER}" https://api.github.com/authorizations/${ID}
 ## ToDo
 - JavaScript から操作する方法の確立
   - XMLHttpRequest で OK なはず
-  - GitHub API は CORS をサポートしている : [参考](https://developer.github.com/v3/#cross-origin-resource-sharing)
+  - GitHub API は CORS をサポートしている（[参考](https://developer.github.com/v3/#cross-origin-resource-sharing)）
 
 ## 参考情報
 
