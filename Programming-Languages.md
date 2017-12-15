@@ -10,14 +10,33 @@
 - [Speedy.js](https://github.com/MichaReiser/speedy.js)
 - [ThinScript](https://github.com/evanw/thinscript)
 
-## JavaScript Transpiler
-- [CoffeeScript](https://github.com/jashkenas/coffeescript/)
+## AltJS
+- [CoffeeScript](https://github.com/jashkenas/coffeescript)
+- [Scala.js](https://github.com/scala-js/scala-js)
+- [Kotlin](https://github.com/JetBrains/kotlin/tree/master/js)
+- [PureScript](https://github.com/purescript/purescript)
+- [Haste](https://github.com/valderman/haste-compiler)
+- [Elm](https://github.com/elm-lang/elm-compiler)
+- [ClojureScript](https://github.com/clojure/clojurescript)
+- [LiveScript](https://github.com/gkz/LiveScript)
+- [Haxe](https://github.com/HaxeFoundation/haxe)
+- [TypeScript](https://github.com/Microsoft/TypeScript)
 
-## Functional Programming Languages
+- [UHC](https://github.com/UU-ComputerScience/uhc/tree/master)
+- [GHCJS](https://github.com/ghcjs/ghcjs)
+- [Idris](https://github.com/idris-lang/Idris-dev) JavaScript 上の仮想マシンで動くみたい
+- [Fay](https://github.com/faylang/fay)
+- [SMLtoJs](https://github.com/melsman/mlkit/blob/master/README_SMLTOJS.md)
+- [BuckleScript](https://github.com/BuckleScript/bucklescript) 日本語が使えないので。。。
+- [GopherJS](https://github.com/gopherjs/gopherjs)
+- [Shift.JS](https://github.com/shift-js/shift-js)
+
+## PureScript
 - [PureScript](https://github.com/purescript/purescript)
 
 ## Haskell
 - [GHC](https://github.com/ghc/ghc)
+- [Haste](https://github.com/valderman/haste-compiler)
 - [GHCJS](https://github.com/ghcjs/ghcjs)
 
 ## OCaml
@@ -50,6 +69,9 @@
 
 ## Swift
 - [ShiftJS](https://github.com/shift-js/shift-js)
+
+## Rust
+- [Rust](https://github.com/rust-lang/rust)
 
 ## Go
 - [GopherJS](https://github.com/gopherjs/gopherjs)
