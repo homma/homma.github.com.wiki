@@ -31,6 +31,9 @@
 - [GopherJS](https://github.com/gopherjs/gopherjs)
 - [Shift.JS](https://github.com/shift-js/shift-js)
 
+### AltJS の一覧
+- https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS
+
 ## Functional
 
 ### PureScript
