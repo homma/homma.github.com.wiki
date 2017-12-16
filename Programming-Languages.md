@@ -84,6 +84,9 @@
 ### Go
 - [GopherJS](https://github.com/gopherjs/gopherjs)
 
+## C
+- [TinyCC](https://github.com/TinyCC/tinycc)
+
 ## Scripting
 
 ### Lua
@@ -91,9 +94,6 @@
 
 ## Elixir
 - [Elixir](https://github.com/elixir-lang/elixir)
-
-## C
-- [TinyCC](https://github.com/TinyCC/tinycc)
 
 ## Dylan
 - [Open Dylan](https://github.com/dylan-lang/opendylan)
