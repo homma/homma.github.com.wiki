@@ -31,53 +31,66 @@
 - [GopherJS](https://github.com/gopherjs/gopherjs)
 - [Shift.JS](https://github.com/shift-js/shift-js)
 
-## PureScript
+## Functional
+
+### PureScript
 - [PureScript](https://github.com/purescript/purescript)
 
-## Haskell
+### Haskell
 - [GHC](https://github.com/ghc/ghc)
 - [Haste](https://github.com/valderman/haste-compiler)
 - [GHCJS](https://github.com/ghcjs/ghcjs)
 
-## OCaml
+### OCaml
 - [OCaml](https://github.com/ocaml)
 - [BuckleScript](https://github.com/BuckleScript/bucklescript)
 - [js_of_ocaml](https://github.com/ocsigen/js_of_ocaml)
 
-## Standard ML
+### Standard ML
 - [MLton](https://github.com/MLton/mlton)
 - [Poly/ML](https://github.com/polyml/polyml)
 - [Moscow ML](https://github.com/kfl/mosml)
 - [MLKit](https://github.com/melsman/mlkit)
 
-## Common Lisp
+## Lisp
+
+### Common Lisp
 - [Clozure CL](https://github.com/Clozure/ccl)
 - [SBCL](https://github.com/sbcl/sbcl)
 - [CMUCL](https://github.com/rtoy/cmucl)
 - [Corman Lisp](https://github.com/sharplispers/cormanlisp)
 
-## Scheme
+### Scheme
 - [Gauche](https://github.com/shirok/Gauche)
 - [ChezScheme](https://github.com/cisco/ChezScheme)
 - [BiwaScheme](https://github.com/biwascheme/biwascheme)
 - [Scsh](https://github.com/scheme/scsh)
 
-## Smalltak
+## OOPL
+
+### Smalltak
 - [SqueakJS](https://github.com/bertfreudenberg/SqueakJS)
 - [Gnu Smalltalk](https://github.com/gnu-smalltalk)
 - [Strongtalk](https://github.com/talksmall/Strongtalk)
 
-## Swift
+## Low Level / General Purpose
+
+### Swift
 - [ShiftJS](https://github.com/shift-js/shift-js)
 
-## Rust
+### Rust
 - [Rust](https://github.com/rust-lang/rust)
 
-## Go
+### Go
 - [GopherJS](https://github.com/gopherjs/gopherjs)
 
 ## Scripting
+
+### Lua
 - [Lua](https://github.com/lua/lua)
+
+## Elixir
+- [Elixir](https://github.com/elixir-lang/elixir)
 
 ## C
 - [TinyCC](https://github.com/TinyCC/tinycc)
