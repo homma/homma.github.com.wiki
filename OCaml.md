@@ -1,4 +1,8 @@
-# Study
+## 配列アクセス
+配列アクセスのリテラルはないみたい
+````ocaml
+String.get "foo" 0;;
+````
 
 ## 学習リソース
 - [OCaml チュートリアル](https://ocaml.org/learn/tutorials/index.ja.html)
