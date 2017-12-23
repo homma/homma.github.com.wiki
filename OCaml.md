@@ -1,8 +1,4 @@
-## 配列アクセス
-配列アクセスのリテラルはないみたい
-````ocaml
-String.get "foo" 0;;
-````
+# ドキュメント
 
 ## 学習リソース
 - [OCaml チュートリアル](https://ocaml.org/learn/tutorials/index.ja.html)
@@ -11,7 +7,53 @@ String.get "foo" 0;;
 - [User's Manual](https://caml.inria.fr/pub/docs/manual-ocaml/)
 - [Developing application with Objective Caml](https://caml.inria.fr/pub/docs/oreilly-book/html/index.html)
 
+# 文法
+
+## コードのエントリーポイント
+エントリーポイントが必要なのか、という気もしますが...  
+"let () = " でも "let _ = " でも、どちらでも良い
+
+````ocaml
+let () = <main program>
+let _ = <main program>
+````
+
+## 配列アクセス
+配列アクセスのリテラルはないみたい
+````ocaml
+String.get "foo" 0;;
+````
+
 ## 数値表現
+
+````ocaml
+# 0,0n,0l,0L;;
+- : int * nativeint * int32 * int64 = (0, 0n, 0l, 0L)
+````
+
+## 数値演算
+````ocaml
+# Int32.add 1l 2l;;
+- : int32 = 3l
+# Int32.mul 3l 4l;;
+- : int32 = 12l
+# Int32.sub 0l 10l;;
+- : int32 = -10l
+# Int32.div 0l 3l;;
+- : int32 = 0l
+# Int32.div 0l 0l;;
+Exception: Division_by_zero.
+````
+
+## 2.0 は 2. と書ける
+````ocaml
+# 2. ** 8.
+  ;;
+- : float = 256.
+````
+- OCaml's exponential operator uses float for its arguments.
+
+## n 進数
 2 進数、8 進数、16 進数の表記方法が用意されている
 ````ocaml
 # 0b1, 0o7, 0xF;;
@@ -20,14 +62,7 @@ String.get "foo" 0;;
 - : int = 321
 ````
 
-## コンパイル情報
-S 式的なものが出力される
-````ocaml
-$ ocaml -dlambda
-# let foo = "foo";;
-(let (foo/1360 = "foo") (apply (field 1 (global Toploop!)) "foo" foo/1360))
-val foo : string = "foo"
-````
+便利
 
 ## ターミナル出力
 
@@ -190,6 +225,51 @@ val ln : string = "hello"
 - [OCaml プログラムで欧文以外の文字を使う方法](https://github.com/camlspotter/ocaml-zippy-tutorial-in-japanese/blob/master/ocaml_i18n.md)
   - ありがたい情報
 
+## 日本語出力
+参考 : [OCaml プログラムで欧文以外の文字を使う方法](https://github.com/camlspotter/ocaml-zippy-tutorial-in-japanese/blob/master/ocaml_i18n.md)
+
+````sh
+$ vi ~/.ocamlinit
+let printer ppf = Format.fprintf ppf "\"%s\"";;
+#install_printer printer
+````
+
+## 関数合成
+- [Pervasives](https://caml.inria.fr/pub/docs/manual-ocaml/libref/Pervasives.html)
+
+- fun1 @@ fun2 @@ fun3 arg で、fun1 (fun2 (fun3 arg)) の意味
+- fun1 arg |> fun2 |> fun3 で、fun3 (fun2 (fun1 arg)) の意味
+
+````ocaml
+print_endline @@ string_of_int 0;
+string_of_int 0 |> print_endline;;
+````
+
+- @@ は ML の o や Haskell の . に相当
+- 良い感じ
+
+# ツール情報
+
+## インストール
+- https://ocaml.org/docs/install.html#macOS
+
+````sh
+$ brew install ocaml
+$ brew install opam
+$ opam init
+$ echo 'eval `opam config env`' >> ~/.profile
+$ . ~/.profile
+````
+
+## コンパイル情報
+S 式的なものが出力される
+````ocaml
+$ ocaml -dlambda
+# let foo = "foo";;
+(let (foo/1360 = "foo") (apply (field 1 (global Toploop!)) "foo" foo/1360))
+val foo : string = "foo"
+````
+
 ## REPL
 ocaml toplevel
 - そもそも行編集機能がない
@@ -207,75 +287,8 @@ rlwrap
 ledit
 - 開発終了している模様
 
-## utop
-- https://github.com/diml/utop
-
-- #utop_bindings;; するとキーバインドを確認できる
-  - 大体は普通の emacs 風のキーバインド
-
-### 良いところ
-- キーワードや変数を補完してくれる
-
-### ダメなところ
-- macOS だとメタキーが使えない
-  - Terminal.app の設定で「メタキーとして Option キーを使用」にチェックを入れると、Option キーがメタキーになる
-- Ctrl-P で上の行に移動できるけど、一番上の行にいる時に、一つ前のコードに移動できない
-  - Opt をメタキーにして、Opt-P を使用することは可能ですが、Opt-P は押しづらい
-- 全角文字には対応していない
-  - カーソルの位置は半角文字の文字数で決まっているみたい
-
-- 不要な情報が表示される
-  - 時刻が入っている行は不要
-
-## 数値
-````ocaml
-# 0,0n,0l,0L;;
-- : int * nativeint * int32 * int64 = (0, 0n, 0l, 0L)
-````
-
-演算
-````ocaml
-# Int32.add 1l 2l;;
-- : int32 = 3l
-# Int32.mul 3l 4l;;
-- : int32 = 12l
-# Int32.sub 0l 10l;;
-- : int32 = -10l
-# Int32.div 0l 3l;;
-- : int32 = 0l
-# Int32.div 0l 0l;;
-Exception: Division_by_zero.
-````
-
-## 2.0 は 2. と書ける
-````ocaml
-# 2. ** 8.
-  ;;
-- : float = 256.
-````
-- OCaml's exponential operator uses float for its arguments.
-
-## インストール
-- https://ocaml.org/docs/install.html#macOS
-
-````sh
-$ brew install ocaml
-$ brew install opam
-$ opam init
-$ echo 'eval `opam config env`' >> ~/.profile
-$ . ~/.profile
-````
-
-### 日本語出力
-参考 : [OCaml プログラムで欧文以外の文字を使う方法](https://github.com/camlspotter/ocaml-zippy-tutorial-in-japanese/blob/master/ocaml_i18n.md)
-
-````sh
-$ vi ~/.ocamlinit
-let printer ppf = Format.fprintf ppf "\"%s\"";;
-#install_printer printer
-````
-
 ### utop
+- https://github.com/diml/utop
 - https://github.com/realworldocaml/book/wiki/Installation-Instructions
 - rlwrap よりも utop を使用することが推奨されているみたい
 - core もインストールが推奨されている
@@ -285,7 +298,24 @@ $ opam install core utop
 $ utop
 ````
 
+- #utop_bindings;; するとキーバインドを確認できる
+  - 大体は普通の emacs 風のキーバインド
+
 - utop は微妙な感じ。センス！
+
+#### 良いところ
+- キーワードや変数を補完してくれる
+
+#### ダメなところ
+- macOS だとメタキーが使えない
+  - Terminal.app の設定で「メタキーとして Option キーを使用」にチェックを入れると、Option キーがメタキーになる
+- Ctrl-P で上の行に移動できるけど、一番上の行にいる時に、一つ前のコードに移動できない
+  - Opt をメタキーにして、Opt-P を使用することは可能ですが、Opt-P は押しづらい
+- 全角文字には対応していない
+  - カーソルの位置は半角文字の文字数で決まっているみたい
+
+- 不要な情報が表示される
+  - 時刻が入っている行は不要
 
 ### rlwrap
 インストール
@@ -303,17 +333,3 @@ $ vi ~/.profile
 
 - rlwrap は行単位での編集しかできない（;; 単位で戻れない）
 - シンボルの補完ができない
-
-## 関数合成
-- [Pervasives](https://caml.inria.fr/pub/docs/manual-ocaml/libref/Pervasives.html)
-
-- fun1 @@ fun2 @@ fun3 arg で、fun1 (fun2 (fun3 arg)) の意味
-- fun1 arg |> fun2 |> fun3 で、fun3 (fun2 (fun1 arg)) の意味
-
-````ocaml
-print_endline @@ string_of_int 0;
-string_of_int 0 |> print_endline;;
-````
-
-- @@ は ML の o や Haskell の . に相当
-- 良い感じ
