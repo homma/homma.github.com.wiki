@@ -1,8 +1,8 @@
-# Lem
+## Lem
 - https://github.com/cxxxr/lem
 > Lem is the editor/IDE well-tuned for Common Lisp.
 
-# Install
+## Install
 ````sh
 $ brew install roswell
 $ ros install cxxxr/lem
@@ -10,38 +10,41 @@ $ export PATH=${PATH}:${HOME}/.roswell/bin
 $ lem
 ````
 
-# Update
+## Update
 ````sh
 $ ros update cxxxr/lem
 ````
 
-# Emacs Tips
+## Emacs Tips
 
-## メタキー
+### メタキー
 - デフォルトでは option キー
 - 押しづらい
 
-## Lisp プログラムの評価
+### Lisp プログラムの評価
 - プログラムの行末の一つ後ろに移動して `ctrl-e`
 - `opt-:` でミニバッファに移動して Lisp プログラムを入力する
   - `opt-:` は `opt-shift-;`
 
-## Window を分割する
+### Window を分割する
 - `ctrl-x 2`
 
-## Window を消す
+### Window を消す
 - `ctrl-x 0` でカーソルがあるウィンドウを消去
 - `ctrl-x 1` でカーソルがあるウィンドウ以外を消去
 
-# Lem Tips
+### Window 間の移動
+- `ctrl-o`
 
-## 設定ファイル
+## Lem Tips
+
+### 設定ファイル
 - ~/.lem/init.lisp
 
-## モードライン情報
+### モードライン情報
 `(lem:modeline-name lem::*current-window*)` でファイル名を取得できる
 
-## vi-mode
+### vi-mode
 - `opt-x vi-mode` で vi-mode を開始できる
 - ~/.lem/init.lisp に `(lem-vi-mode:vi-mode)` を設定するとデフォルトで vi-mode になる
   - https://github.com/cxxxr/lem/tree/master/modes/vi-mode
@@ -50,9 +53,9 @@ $ ros update cxxxr/lem
   - vim と比較して、lem ではモードラインの更新が発生するため、画面の更新の遅れやチラツキが発生しているように感じる
 - `Opt-x vi-mode` で vi-mode を使用する場合と、`~/.lem/init.lisp` に `(lem-vi-mode:vi-mode)` を設定して vi-mode を使用する場合ではカーソルの移動速度が異なる
 
-# ToDo
+## ToDo
 
-## Lem: モードラインが更新されないようにしたい
+### Lem: モードラインが更新されないようにしたい
 - モードラインの更新が入ると画面の更新が遅くなるため
 - emacs だと `(setq mode-line-format nil)` でモードラインを消せる
 - lem ではモードラインは `lem:modeline-format` みたいですが、`(setq lem:modeline-format nil)` しても表示は消えず
