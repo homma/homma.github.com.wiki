@@ -10,6 +10,11 @@ $ export PATH=${PATH}:${HOME}/.roswell/bin
 $ lem
 ````
 
+# Update
+````sh
+$ ros update cxxxr/lem
+````
+
 # Basic Tips
 
 ## メタキー
