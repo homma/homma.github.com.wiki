@@ -15,7 +15,7 @@ $ lem
 $ ros update cxxxr/lem
 ````
 
-# Basic Tips
+# Emacs Tips
 
 ## メタキー
 - デフォルトでは option キー
@@ -33,7 +33,7 @@ $ ros update cxxxr/lem
 - `ctrl-x 0` でカーソルがあるウィンドウを消去
 - `ctrl-x 1` でカーソルがあるウィンドウ以外を消去
 
-# Tips
+# Lem Tips
 
 ## 設定ファイル
 - ~/.lem/init.lisp
