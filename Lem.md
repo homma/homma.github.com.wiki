@@ -19,6 +19,10 @@ $ ros update cxxxr/lem
 
 ## Keybind Tips
 
+### キーバインドの探し方
+- 実装を見るのが一番早い
+- https://github.com/cxxxr/lem/blob/master/lib/core/command.lisp
+
 ### メタキー
 - option キー
 - Terminal.app の設定
