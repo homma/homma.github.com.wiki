@@ -55,7 +55,7 @@ $ ros update cxxxr/lem
 
 - `j` や `k` を押しっぱなしにしてカーソルを移動すると、カーソルの表示がカーソルの移動に追随できないタイミングがある。  
   - vim と比較して、lem ではモードラインの更新が発生するため、画面の更新の遅れやチラツキが発生しているように感じる
-- `Opt-x vi-mode` で vi-mode を使用する場合と、`~/.lem/init.lisp` に `(lem-vi-mode:vi-mode)` を設定して vi-mode を使用する場合ではカーソルの移動速度が異なる
+- `opt-x vi-mode` で vi-mode を使用する場合と、`~/.lem/init.lisp` に `(lem-vi-mode:vi-mode)` を設定して vi-mode を使用する場合ではカーソルの移動速度が異なる
 
 ## ToDo
 
