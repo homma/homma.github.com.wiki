@@ -17,14 +17,18 @@ $ ros update cxxxr/lem
 
 ## Emacs Tips
 
+## Keybind Tips
+
 ### メタキー
-- デフォルトでは option キー
-- 押しづらい
+- option キー
+- Terminal.app の設定
+
+### ヘルプ
+- `ctrl-x ?` (`ctrl-x shift-/`)
 
 ### Lisp プログラムの評価
 - プログラムの行末の一つ後ろに移動して `ctrl-e`
-- `opt-:` でミニバッファに移動して Lisp プログラムを入力する
-  - `opt-:` は `opt-shift-;`
+- `opt-:` (`opt-shift-;`) でミニバッファに移動して Lisp プログラムを入力する
 
 ### Window を分割する
 - `ctrl-x 2`
