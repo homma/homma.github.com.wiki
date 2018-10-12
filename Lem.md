@@ -23,7 +23,7 @@ $ ros update cxxxr/lem
 - option キー
 - Terminal.app の設定
 
-### ヘルプ
+### キーバインドヘルプ
 - `ctrl-x ?` (`ctrl-x shift-/`)
 
 ### Lisp プログラムの評価
