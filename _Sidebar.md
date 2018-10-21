@@ -1,5 +1,7 @@
-[docs](https://github.com/homma/docs/)  
-[Scheme 48 Hours](https://github.com/homma/docs/blob/master/programming/scheme_in_48_hours.md)
+#### Active Repos
+[docs](https://github.com/homma/docs)
+[js-utils](https://github.com/homma/js-utils)  
+[cl-misc](https://github.com/homma/cl-misc)
 
 #### 外部リンク
 [Lem](https://github.com/cxxxr/lem)
