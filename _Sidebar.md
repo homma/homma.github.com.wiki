@@ -5,7 +5,7 @@
 #### Active Repos
 [docs](https://github.com/homma/docs)  
 [plz-js](https://github.com/homma/plz-js)  
-[electron-misc](https://github.com/homma/electron-utils)  
+[electron-misc](https://github.com/homma/electron-misc)  
 [js-utils](https://github.com/homma/js-utils)  
 [cl-misc](https://github.com/homma/cl-misc)
 
